@@ -1,0 +1,28 @@
+# Data (too large / not source-controlled)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Saved model weights
+saved_models/*
+!saved_models/.gitkeep
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Personal study material (theory notes, code walkthroughs, build prompt)
+docs/
+CLAUDE_CODE_PROMPT.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
